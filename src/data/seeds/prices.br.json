@@ -1,0 +1,38 @@
+[
+  {
+    "city": "São Paulo",
+    "pharmacy": "Farmácia Paulista",
+    "domain": "farmaciapaulista.com.br",
+    "url": "https://farmaciapaulista.com.br/semaglutide-1mg",
+    "medication": "Semaglutide 1 mg pen",
+    "normalizedKey": "semaglutide|pen|1mg",
+    "packSize": "3 pens",
+    "priceLocal": 2890,
+    "currency": "BRL",
+    "lastVerified": "2024-03-04T12:00:00Z"
+  },
+  {
+    "city": "São Paulo",
+    "pharmacy": "Vila Madalena Metabolics",
+    "domain": "vilametal.com.br",
+    "url": "https://vilametal.com.br/ozempic-pen",
+    "medication": "Semaglutide 1 mg pen",
+    "normalizedKey": "semaglutide|pen|1mg",
+    "packSize": "3 pens",
+    "priceLocal": 3010,
+    "currency": "BRL",
+    "lastVerified": "2024-02-22T08:45:00Z"
+  },
+  {
+    "city": "São Paulo",
+    "pharmacy": "Botica Liberdade",
+    "domain": "boticaliberdade.com.br",
+    "url": "https://boticaliberdade.com.br/finasterida-1mg",
+    "medication": "Finasteride 1 mg tablet",
+    "normalizedKey": "finasteride|tablet|1mg",
+    "packSize": "90 tablets",
+    "priceLocal": 155,
+    "currency": "BRL",
+    "lastVerified": "2024-02-28T11:15:00Z"
+  }
+]

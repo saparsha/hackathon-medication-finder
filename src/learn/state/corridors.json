@@ -1,0 +1,90 @@
+{
+  "semaglutide|pen|1mg": [
+    {
+      "city": "Online",
+      "country": "US",
+      "confirmations": 15,
+      "volatility": 0.04,
+      "lastSeen": "2025-10-01T00:00:00Z"
+    },
+    {
+      "city": "Istanbul",
+      "country": "TR",
+      "confirmations": 12,
+      "volatility": 0.08,
+      "lastSeen": "2024-03-01T00:00:00Z"
+    },
+    {
+      "city": "Mexico City",
+      "country": "MX",
+      "confirmations": 9,
+      "volatility": 0.12,
+      "lastSeen": "2024-02-27T00:00:00Z"
+    },
+    {
+      "city": "Lisbon",
+      "country": "PT",
+      "confirmations": 6,
+      "volatility": 0.07,
+      "lastSeen": "2024-03-02T00:00:00Z"
+    },
+    {
+      "city": "Paris",
+      "country": "FR",
+      "confirmations": 5,
+      "volatility": 0.06,
+      "lastSeen": "2024-03-03T00:00:00Z"
+    },
+    {
+      "city": "São Paulo",
+      "country": "BR",
+      "confirmations": 4,
+      "volatility": 0.14,
+      "lastSeen": "2024-03-04T00:00:00Z"
+    }
+  ],
+  "finasteride|tablet|1mg": [
+    {
+      "city": "Online",
+      "country": "US",
+      "confirmations": 10,
+      "volatility": 0.05,
+      "lastSeen": "2025-10-02T00:00:00Z"
+    },
+    {
+      "city": "Lisbon",
+      "country": "PT",
+      "confirmations": 7,
+      "volatility": 0.05,
+      "lastSeen": "2024-02-28T00:00:00Z"
+    },
+    {
+      "city": "Istanbul",
+      "country": "TR",
+      "confirmations": 5,
+      "volatility": 0.09,
+      "lastSeen": "2024-02-26T00:00:00Z"
+    },
+    {
+      "city": "Paris",
+      "country": "FR",
+      "confirmations": 4,
+      "volatility": 0.06,
+      "lastSeen": "2024-03-01T00:00:00Z"
+    },
+    {
+      "city": "Mexico City",
+      "country": "MX",
+      "confirmations": 3,
+      "volatility": 0.11,
+      "lastSeen": "2024-02-25T00:00:00Z"
+    },
+    {
+      "city": "São Paulo",
+      "country": "BR",
+      "confirmations": 3,
+      "volatility": 0.13,
+      "lastSeen": "2024-03-02T00:00:00Z"
+    }
+  ]
+}

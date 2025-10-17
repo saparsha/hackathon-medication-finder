@@ -1,0 +1,50 @@
+[
+  {
+    "city": "Istanbul",
+    "pharmacy": "Anadolu Pharmacy",
+    "domain": "anadolupharma.tr",
+    "url": "https://anadolupharma.tr/products/semaglutide-1mg-pen",
+    "medication": "Semaglutide 1 mg pen",
+    "normalizedKey": "semaglutide|pen|1mg",
+    "packSize": "3 pens",
+    "priceLocal": 10450,
+    "currency": "TRY",
+    "lastVerified": "2024-03-01T12:00:00Z"
+  },
+  {
+    "city": "Istanbul",
+    "pharmacy": "Bosphorus Health",
+    "domain": "bosphorushealth.tr",
+    "url": "https://bosphorushealth.tr/semaglutide-pen",
+    "medication": "Semaglutide 1 mg pen",
+    "normalizedKey": "semaglutide|pen|1mg",
+    "packSize": "3 pens",
+    "priceLocal": 10990,
+    "currency": "TRY",
+    "lastVerified": "2024-02-20T09:00:00Z"
+  },
+  {
+    "city": "Istanbul",
+    "pharmacy": "Galata Med",
+    "domain": "galatamed.tr",
+    "url": "https://galatamed.tr/finasteride-1mg",
+    "medication": "Finasteride 1 mg tablet",
+    "normalizedKey": "finasteride|tablet|1mg",
+    "packSize": "90 tablets",
+    "priceLocal": 1890,
+    "currency": "TRY",
+    "lastVerified": "2024-02-28T15:30:00Z"
+  },
+  {
+    "city": "Istanbul",
+    "pharmacy": "Kadikoy Rx",
+    "domain": "kadikoyrx.tr",
+    "url": "https://kadikoyrx.tr/finasteride",
+    "medication": "Finasteride 1 mg tablet",
+    "normalizedKey": "finasteride|tablet|1mg",
+    "packSize": "90 tablets",
+    "priceLocal": 1785,
+    "currency": "TRY",
+    "lastVerified": "2024-03-05T11:45:00Z"
+  }
+]

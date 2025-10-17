@@ -1,0 +1,116 @@
+{
+  "LAX": [
+    {
+      "destinationCity": "Istanbul",
+      "destinationCountry": "TR",
+      "carrier": "Turkish Airlines",
+      "departDate": "2025-11-01",
+      "returnDate": "2025-11-08",
+      "durationHours": 27,
+      "priceLocal": 512,
+      "currency": "USD",
+      "source": "Seed"
+    },
+    {
+      "destinationCity": "Mexico City",
+      "destinationCountry": "MX",
+      "carrier": "Alaska",
+      "departDate": "2025-10-24",
+      "returnDate": "2025-10-29",
+      "durationHours": 11,
+      "priceLocal": 135,
+      "currency": "USD",
+      "source": "Seed"
+    },
+    {
+      "destinationCity": "Lisbon",
+      "destinationCountry": "PT",
+      "carrier": "TAP",
+      "departDate": "2025-11-04",
+      "returnDate": "2025-11-11",
+      "durationHours": 20,
+      "priceLocal": 620,
+      "currency": "USD",
+      "source": "Seed"
+    },
+    {
+      "destinationCity": "Paris",
+      "destinationCountry": "FR",
+      "carrier": "Air France",
+      "departDate": "2025-11-07",
+      "returnDate": "2025-11-14",
+      "durationHours": 19,
+      "priceLocal": 460,
+      "currency": "USD",
+      "source": "Seed"
+    },
+    {
+      "destinationCity": "São Paulo",
+      "destinationCountry": "BR",
+      "carrier": "LATAM",
+      "departDate": "2025-11-09",
+      "returnDate": "2025-11-16",
+      "durationHours": 22,
+      "priceLocal": 675,
+      "currency": "USD",
+      "source": "Seed"
+    }
+  ],
+  "SFO": [
+    {
+      "destinationCity": "Istanbul",
+      "destinationCountry": "TR",
+      "carrier": "Turkish Airlines",
+      "departDate": "2025-11-03",
+      "returnDate": "2025-11-10",
+      "durationHours": 25,
+      "priceLocal": 526,
+      "currency": "USD",
+      "source": "Seed"
+    },
+    {
+      "destinationCity": "Mexico City",
+      "destinationCountry": "MX",
+      "carrier": "United",
+      "departDate": "2025-10-26",
+      "returnDate": "2025-10-31",
+      "durationHours": 9,
+      "priceLocal": 170,
+      "currency": "USD",
+      "source": "Seed"
+    },
+    {
+      "destinationCity": "Lisbon",
+      "destinationCountry": "PT",
+      "carrier": "TAP",
+      "departDate": "2025-11-05",
+      "returnDate": "2025-11-12",
+      "durationHours": 21,
+      "priceLocal": 670,
+      "currency": "USD",
+      "source": "Seed"
+    },
+    {
+      "destinationCity": "Paris",
+      "destinationCountry": "FR",
+      "carrier": "Air France",
+      "departDate": "2025-11-08",
+      "returnDate": "2025-11-15",
+      "durationHours": 18,
+      "priceLocal": 510,
+      "currency": "USD",
+      "source": "Seed"
+    },
+    {
+      "destinationCity": "São Paulo",
+      "destinationCountry": "BR",
+      "carrier": "United",
+      "departDate": "2025-11-10",
+      "returnDate": "2025-11-17",
+      "durationHours": 20,
+      "priceLocal": 460,
+      "currency": "USD",
+      "source": "Seed"
+    }
+  ]
+}

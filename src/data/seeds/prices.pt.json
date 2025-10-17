@@ -1,0 +1,50 @@
+[
+  {
+    "city": "Lisbon",
+    "pharmacy": "Baixa Pharma",
+    "domain": "baixapharma.pt",
+    "url": "https://baixapharma.pt/semaglutide-pen",
+    "medication": "Semaglutide 1 mg pen",
+    "normalizedKey": "semaglutide|pen|1mg",
+    "packSize": "3 pens",
+    "priceLocal": 640,
+    "currency": "EUR",
+    "lastVerified": "2024-03-03T08:00:00Z"
+  },
+  {
+    "city": "Lisbon",
+    "pharmacy": "Chiado Wellness",
+    "domain": "chiadowellness.pt",
+    "url": "https://chiadowellness.pt/ozempic-pen",
+    "medication": "Semaglutide 1 mg pen",
+    "normalizedKey": "semaglutide|pen|1mg",
+    "packSize": "3 pens",
+    "priceLocal": 675,
+    "currency": "EUR",
+    "lastVerified": "2024-02-25T13:45:00Z"
+  },
+  {
+    "city": "Lisbon",
+    "pharmacy": "Parque das Nacoes Rx",
+    "domain": "parque-rx.pt",
+    "url": "https://parque-rx.pt/finasteride-1mg",
+    "medication": "Finasteride 1 mg tablet",
+    "normalizedKey": "finasteride|tablet|1mg",
+    "packSize": "84 tablets",
+    "priceLocal": 42,
+    "currency": "EUR",
+    "lastVerified": "2024-02-29T14:25:00Z"
+  },
+  {
+    "city": "Lisbon",
+    "pharmacy": "Tejo Pharmacy",
+    "domain": "tejopharma.pt",
+    "url": "https://tejopharma.pt/finasteride",
+    "medication": "Finasteride 1 mg tablet",
+    "normalizedKey": "finasteride|tablet|1mg",
+    "packSize": "84 tablets",
+    "priceLocal": 46,
+    "currency": "EUR",
+    "lastVerified": "2024-03-04T09:20:00Z"
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "anadolupharma.tr": {
+    "alpha": 20,
+    "beta": 1,
+    "successEwma": 0.999993452033149,
+    "latencyEwma": 6.493186975989764
+  },
+  "bosphorushealth.tr": {
+    "alpha": 3,
+    "beta": 1,
+    "successEwma": 0.9530908942316842,
+    "latencyEwma": 0.32495926031241296
+  },
+  "galatamed.tr": {
+    "alpha": 3,
+    "beta": 1,
+    "successEwma": 0.9,
+    "latencyEwma": 140
+  },
+  "kadikoyrx.tr": {
+    "alpha": 3,
+    "beta": 1,
+    "successEwma": 0.93,
+    "latencyEwma": 160
+  },
+  "farmaciacondesa.mx": {
+    "alpha": 14,
+    "beta": 1,
+    "successEwma": 0.9998858600783433,
+    "latencyEwma": 13.05670057984001
+  },
+  "cdmxmetabolics.mx": {
+    "alpha": 14,
+    "beta": 1,
+    "successEwma": 0.999847813437791,
+    "latencyEwma": 15.118284881920008
+  },
+  "romanorterx.mx": {
+    "alpha": 3,
+    "beta": 1,
+    "successEwma": 0.91,
+    "latencyEwma": 150
+  },
+  "chapultepecpharma.mx": {
+    "alpha": 3,
+    "beta": 1,
+    "successEwma": 0.9,
+    "latencyEwma": 165
+  },
+  "baixapharma.pt": {
+    "alpha": 12,
+    "beta": 1,
+    "successEwma": 0.9997291915275925,
+    "latencyEwma": 17.448304640000003
+  },
+  "chiadowellness.pt": {
+    "alpha": 11,
+    "beta": 1,
+    "successEwma": 0.9994583830551855,
+    "latencyEwma": 20.132659200000013
+  },
+  "parque-rx.pt": {
+    "alpha": 3,
+    "beta": 1,
+    "successEwma": 0.92,
+    "latencyEwma": 140
+  },
+  "tejopharma.pt": {
+    "alpha": 3,
+    "beta": 1,
+    "successEwma": 0.9,
+    "latencyEwma": 155
+  },
+  "pharmacie-republique.fr": {
+    "alpha": 12,
+    "beta": 1,
+    "successEwma": 0.9996966945109038,
+    "latencyEwma": 15.569256448000008
+  },
+  "parisendo.fr": {
+    "alpha": 12,
+    "beta": 1,
+    "successEwma": 0.9996360334130845,
+    "latencyEwma": 17.716740096000006
+  },
+  "pharmacie-saintlazare.fr": {
+    "alpha": 2,
+    "beta": 1,
+    "successEwma": 0.91,
+    "latencyEwma": 150
+  },
+  "farmaciapaulista.com.br": {
+    "alpha": 10,
+    "beta": 1,
+    "successEwma": 0.9987426749495378,
+    "latencyEwma": 33.55443200000001
+  },
+  "vilametal.com.br": {
+    "alpha": 10,
+    "beta": 1,
+    "successEwma": 0.9985492403263896,
+    "latencyEwma": 36.231014400000014
+  },
+  "boticaliberdade.com.br": {
+    "alpha": 2,
+    "beta": 1,
+    "successEwma": 0.89,
+    "latencyEwma": 190
+  },
+  "goodrx.com": {
+    "alpha": 13,
+    "beta": 1,
+    "successEwma": 0.9997291915275925,
+    "latencyEwma": 16.106127360000013
+  },
+  "blinkhealth.com": {
+    "alpha": 12,
+    "beta": 1,
+    "successEwma": 0.9995667064441485,
+    "latencyEwma": 18.79048192
+  },
+  "vidawellnessandbeauty.com": {
+    "alpha": 5,
+    "beta": 6,
+    "successEwma": 0.1565403979999999,
+    "latencyEwma": 200
+  }
+}

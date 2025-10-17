@@ -1,0 +1,38 @@
+[
+  {
+    "city": "Paris",
+    "pharmacy": "Pharmacie République",
+    "domain": "pharmacie-republique.fr",
+    "url": "https://pharmacie-republique.fr/semaglutide-1mg",
+    "medication": "Semaglutide 1 mg pen",
+    "normalizedKey": "semaglutide|pen|1mg",
+    "packSize": "3 pens",
+    "priceLocal": 76,
+    "currency": "EUR",
+    "lastVerified": "2024-03-03T10:00:00Z"
+  },
+  {
+    "city": "Paris",
+    "pharmacy": "Paris Endocrine Center",
+    "domain": "parisendo.fr",
+    "url": "https://parisendo.fr/ozempic-pen",
+    "medication": "Semaglutide 1 mg pen",
+    "normalizedKey": "semaglutide|pen|1mg",
+    "packSize": "3 pens",
+    "priceLocal": 83,
+    "currency": "EUR",
+    "lastVerified": "2024-02-26T15:00:00Z"
+  },
+  {
+    "city": "Paris",
+    "pharmacy": "Pharmacie Saint-Lazare",
+    "domain": "pharmacie-saintlazare.fr",
+    "url": "https://pharmacie-saintlazare.fr/finasteride-1mg",
+    "medication": "Finasteride 1 mg tablet",
+    "normalizedKey": "finasteride|tablet|1mg",
+    "packSize": "84 tablets",
+    "priceLocal": 52,
+    "currency": "EUR",
+    "lastVerified": "2024-03-01T09:30:00Z"
+  }
+]

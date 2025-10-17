@@ -1,0 +1,50 @@
+[
+  {
+    "city": "Mexico City",
+    "pharmacy": "Farmacia Condesa",
+    "domain": "farmaciacondesa.mx",
+    "url": "https://farmaciacondesa.mx/semaglutide-1mg-pen",
+    "medication": "Semaglutide 1 mg pen",
+    "normalizedKey": "semaglutide|pen|1mg",
+    "packSize": "2 pens",
+    "priceLocal": 14500,
+    "currency": "MXN",
+    "lastVerified": "2024-03-02T16:00:00Z"
+  },
+  {
+    "city": "Mexico City",
+    "pharmacy": "CDMX Metabolics",
+    "domain": "cdmxmetabolics.mx",
+    "url": "https://cdmxmetabolics.mx/ozempic-pen",
+    "medication": "Semaglutide 1 mg pen",
+    "normalizedKey": "semaglutide|pen|1mg",
+    "packSize": "2 pens",
+    "priceLocal": 15200,
+    "currency": "MXN",
+    "lastVerified": "2024-02-18T12:12:00Z"
+  },
+  {
+    "city": "Mexico City",
+    "pharmacy": "Roma Norte RX",
+    "domain": "romanorterx.mx",
+    "url": "https://romanorterx.mx/finasteride-1mg",
+    "medication": "Finasteride 1 mg tablet",
+    "normalizedKey": "finasteride|tablet|1mg",
+    "packSize": "90 tablets",
+    "priceLocal": 980,
+    "currency": "MXN",
+    "lastVerified": "2024-02-27T09:45:00Z"
+  },
+  {
+    "city": "Mexico City",
+    "pharmacy": "Chapultepec Pharmacy",
+    "domain": "chapultepecpharma.mx",
+    "url": "https://chapultepecpharma.mx/finasteride",
+    "medication": "Finasteride 1 mg tablet",
+    "normalizedKey": "finasteride|tablet|1mg",
+    "packSize": "90 tablets",
+    "priceLocal": 1040,
+    "currency": "MXN",
+    "lastVerified": "2024-03-06T10:20:00Z"
+  }
+]
