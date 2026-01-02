@@ -10,25 +10,6 @@ MediFly Compare aligns U.S. cash medication prices with vetted international tra
 4. `pnpm dev`
 5. Visit `http://localhost:3000`
 
-## 3-minute demo script
-
-1. **Kickoff (0:00 – 0:30)**
-   - Open `http://localhost:3000`.
-   - Input `semaglutide 1 mg pen`, keep airport `LAX`, submit. Mention the guardrails banner.
-2. **Streaming pipeline (0:30 – 1:30)**
-   - On `/compare`, highlight the live step timeline: start → normalized → countries → prices → flights → optimize.
-   - Call out the parser fallback badge when Istanbul triggers a schema switch (from seeds).
-   - Point to anomaly badges if they appear; note Sentry breadcrumbs flowing in the background.
-3. **Results walkthrough (1:30 – 2:15)**
-   - Review Istanbul, Mexico City, Lisbon cards. Compare Total Trip vs U.S. cash price, savings %, and confidence chip.
-   - Open “Sources & lineage” for Istanbul: emphasize parser lineage, reliability mean, and flight seed provenance.
-4. **Self-improvement loop (2:15 – 2:45)**
-   - Click “Proceed” on Istanbul. Mention the feedback hitting reliability Beta, LinUCB bandit update, and weight tuning.
-   - Re-run the same search; note faster time-to-first bundle and raised confidence (Thompson sampling warm-start).
-5. **Resilience check (2:45 – 3:00)**
-   - Highlight the Istanbul parser fallback signal (cssParser → jsonldParser) and the associated Sentry breadcrumb.
-   - Mention sponsor touchpoints: Apify seeds & actors, Redpanda-compatible bus (in-memory fallback), StackAI/Airia orchestrator stubs, and Sentry observability.
-
 ## Compliance & guarded behavior
 
 - Informational only; no clinical guidance or sourcing of controlled substances.
